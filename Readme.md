@@ -1,6 +1,6 @@
 # Shanti Global Academy — Official School Website
 
-Welcome to the official website repository of **Shanti Global Academy**, designed and developed by **Pawan Manghnani**.
+Welcome to the official website repository of **Shanti Global Academy**, designed and developed by **Nishant Kumar Hati**.
 
 This website serves as an interactive platform for students, parents, teachers, and visitors to stay updated on school activities, admissions, and announcements.
 
@@ -22,8 +22,8 @@ This website serves as an interactive platform for students, parents, teachers, 
 
 ## 🛠️ Technologies Used
 - **Frontend:** HTML5, CSS3, JavaScript  
-- **Responsive Design:** Bootstrap / Tailwind CSS *(whichever you used)*  
-- **Backend (Optional):** PHP / Node.js / Flask *(if applicable)*  
+- **Responsive Design:** Bootstrap / Tailwind CSS  
+- **Backend (Optional):** PHP / Node.js / Flask  
 - **Hosting:** GitHub Pages / Netlify / School Server  
 
 ---
@@ -34,12 +34,12 @@ This website serves as an interactive platform for students, parents, teachers, 
 ---
 
 ## 🙌 Developer  
-**Pawan Manghnani**  
+**Nishant Kumar Hati**  
 
 [GitHub] (https://github.com/TechnoAceX/Shanti-Global-Academy) |
 ---
 
-[LinkedIn] (https://www.linkedin.com/in/pawan-manghnani-267a73240/)
+[LinkedIn] (https://www.linkedin.com/in/nishant-hati-416b7b296/)
 ---
 
 > _"Empowering Education, Nurturing Excellence."_  
