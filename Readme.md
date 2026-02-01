@@ -29,7 +29,7 @@ This website serves as an interactive platform for students, parents, teachers, 
 ---
 
 ## 📸 Live Preview  
-[Visit Website] (https://technoacex.github.io/Shanti-Global-Academy/)
+[Visit Website] (https://nishanthati14-ctrl.github.io/Shanti-Global-Academy/)
 
 ---
 
