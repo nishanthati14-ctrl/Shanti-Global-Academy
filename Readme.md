@@ -36,7 +36,7 @@ This website serves as an interactive platform for students, parents, teachers, 
 ## 🙌 Developer  
 **Nishant Kumar Hati**  
 
-[GitHub] (https://github.com/TechnoAceX/Shanti-Global-Academy) |
+[GitHub] (https://github.com/nishanthati14-ctrl/Shanti-Global-Academy) |
 ---
 
 [LinkedIn] (https://www.linkedin.com/in/nishant-hati-416b7b296/)
